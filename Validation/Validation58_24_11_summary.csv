@@ -1,0 +1,14 @@
+Gene,Cohorts_tested,FDR_significant_cohorts,AUC_ge_0.70_cohorts,Direction_concordance,Priority
+MOSPD1,3,1,0,Concordant Down,Tier 2
+DCAF6,3,0,0,Concordant Up,Tier 3
+GAGE12B,1,0,0,Concordant Down,Tier 3
+NLRP7,3,0,0,Concordant Up,Tier 3
+PAGE5,1,0,0,Concordant Down,Tier 3
+SH2D1A,3,0,0,Concordant Down,Tier 3
+CHIC1,3,0,0,Discordant,Tier 4
+FGF2,3,1,0,Discordant,Tier 4
+IL2RG,3,1,0,Discordant,Tier 4
+P2RY10,3,0,0,Discordant,Tier 4
+PABPC5,3,0,0,Discordant,Tier 4
+PEG3,2,0,0,Discordant,Tier 4
+ZNF711,3,0,1,Discordant,Tier 4
